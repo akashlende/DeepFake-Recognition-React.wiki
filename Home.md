@@ -83,7 +83,21 @@ Our main challenge was to design the flutter app to match the web application. H
   4. Create of list of APIs required to serve the frontend for the backend team.
   5. Integrate the APIs to make the web pages dynamic. 
 
-Here, are the designs of the screens we created in adobe xd before starting the coding part:
-<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Screenshot%202020-12-06_194115.png" width="45%" alt="Home page - dark" />
-<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Screenshot%202020-12-06_194115.png" width="45%" alt="Home page - dark" />
-<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Screenshot%202020-12-06_194115.png" width="45%" alt="Home page - dark" />
+Here, are the designs of the screens we created in Adobe XD before starting the coding part: 
+
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_Login.png" width="15%" alt="Login screen design" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_Signup.png" width="15%" alt="Signup screen design" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_Classify.png" width="15%" alt="Classify screen design" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_Home.png" width="15%" alt="Home screen design" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_History.png" width="15%" alt="History screen design" />
+
+
+
+And, the screenshots of actual flutter app: 
+
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/login.jpeg" width="15%" alt="Login screen" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/signup.jpeg" width="15%" alt="Signup screen" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/home_screen_dark.jpeg" width="15%" alt="Home screen" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/classify_screen.jpeg" width="15%" alt="Classify screen" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/history_screen.jpeg" width="15%" alt="History screen" />
+
