@@ -11,7 +11,7 @@ This project was developed for Bureau of Police Reasearch and Development in ord
 ## 1. The Website - ReactJS Application
 
 We followed the standard procedure developing the web application which consisted of the following steps: 
-  1. Design the adobe XD designs for all the pages. 
+  1. Design the Adobe XD designs for all the pages. 
   2. Decide upon the common libraries, font styles and icon sets. 
   3. Code the static web pages. 
   4. Create of list of APIs required to serve the frontend for the backend team.
@@ -77,11 +77,10 @@ Who doesn't like dark mode nowadays? We gave an option for user to choose betwee
 ## 2. Flutter App for Android
 
 Our main challenge was to design the flutter app to match the web application. Hence, we used same color chart for the flutter app as the react web app and had to implement all the features in the flutter as the react app. We followed the same procedure while creating the flutter app: 
-  1. Design the adobe XD designs for all the pages. 
+  1. Design the Adobe XD designs for all the screens. 
   2. Decide upon the common libraries, font styles and icon sets. 
-  3. Code the static web pages. 
-  4. Create of list of APIs required to serve the frontend for the backend team.
-  5. Integrate the APIs to make the web pages dynamic. 
+  3. Code the static screens. 
+  4. API calls to make the screens dynamic. 
 
 Here, are the designs of the screens we created in Adobe XD before starting the coding part: 
 
@@ -91,6 +90,9 @@ Here, are the designs of the screens we created in Adobe XD before starting the 
 <img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_Home.png" width="15%" alt="Home screen design" />
 <img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_History.png" width="15%" alt="History screen design" />
 
+<br />
+
+<br />
 
 
 And, the screenshots of actual flutter app: 
@@ -101,3 +103,23 @@ And, the screenshots of actual flutter app:
 <img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/classify_screen.jpeg" width="15%" alt="Classify screen" />
 <img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/history_screen.jpeg" width="15%" alt="History screen" />
 
+**Note:** The designs has app drawer but later we decided to drop the app drawer and use a bottom navigation bar instead. 
+
+The app was translated into 8 languages for localization. We used [Convert Package](https://pub.dev/packages/convert) by flutter itself for displaying the text in various languages. Again, to ease the task of conversion to new languages, we kept the entire content in files renamed with respective languages. 
+```
+.
+└── lang
+    ├── en.json
+    └── hi.json
+    └── bn.json
+    └── gu.json
+    └── ml.json
+    └── mr.json
+    └── te.json
+    └── pa.json
+```
+
+We also added the all time user favorite light/dark mode switch in the flutter app from the react website.
+
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/home_screen_light.jpeg" width="30%" alt="Home screen light" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/home_screen_dark.jpeg" width="30%" alt="Home screen dark" />
