@@ -1,0 +1,89 @@
+# Deepfake Video Analysis and Reporting
+
+**Problem Statement**: Real Time image processing and forensic verification of Fake Videos.
+
+
+This project was developed for Bureau of Police Reasearch and Development in order to help them classify videos as deepfake or not. The project was submitted in Smart India Hackathon(SIH) 2020, where our team bagged a spot in the grand finale. We divided the project into 3 parts as:
+ 1. [React Web App](https://github.com/akashlende/Deepfake-Recognition-React) 
+ 2. [Flutter App for Android](https://github.com/richa7maurya/deepfake_app)
+ 3. [Express server](https://github.com/akashlende/Deepfake-Recognition-Server-Node)
+
+## 1. The Website - ReactJS Application
+
+We followed the standard procedure developing the web application which consisted of the following steps: 
+  1. Design the adobe XD designs for all the pages. 
+  2. Decide upon the common libraries, font styles and icon sets. 
+  3. Code the static web pages. 
+  4. Create of list of APIs required to serve the frontend for the backend team.
+  5. Integrate the APIs to make the web pages dynamic. 
+
+Our SIH team came up with creative ideas for the page designs. Every minute details of each and every component were discussed and we fixed on a react template to get started with the implementation part. We decided to use [Font Awesome Icons](https://fontawesome.com/v4.7.0/icons/) and several libraries like [React Dropzone](https://www.npmjs.com/package/react-dropzone), [React PDF](https://www.npmjs.com/package/react-pdf), and many more. 
+
+### The Designs
+The comparisons between the designs we created and the web pages we coded are:
+
+1. Home Page
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/HOME.png" width="45%" alt="Design of Home page" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Screenshot%202020-12-06_194115.png" width="45%" alt="Screenshot of Home page" />
+ 
+2. Classify Page:
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/CLASSIFY.png" width="45%" alt="Design of Classify page" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Screenshot%202020-12-06_194231.png" width="45%" alt="Screenshot of Classify page" />
+ 
+3. History Page:
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/HISTORY.png" width="45%" alt="Design of History page" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Screenshot%202020-12-06_194905.png" width="45%" alt="Screenshot of History page" />
+
+### Multi-Lingual
+The react application was made available in English and 7 Indian languages viz. Hindi, Gujarati, Marathi, Bangla, Malayalam, Punjabi and Telugu.
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Screenshot%202020-12-06_201821.png" width="95%" alt="Home page in hindi" />
+
+To make content translation easier, we wrote all the static content in a single json file which contained the text in all 8 languages. The content.json file looks something like this:
+```{
+    "en": {
+        "home": {
+            "title1": "What are we solving?",
+            "para1": "Cyber Criminals are using Image processing tools and techniques for producing the...",
+            "title2": "Our Approach",
+            "para2": "Our method is based on the observations that current DeepFake algorithm can only generate ...",
+            "para3": "The models are deployed on the node-based web-app which ...",
+            "title3": "Technology Stack",
+            "para4": "PyTorch / OpenCV",
+            "para5": "Python",
+            "para6": "Microsoft Azure",
+            "para7": "ReactJS",
+            "para8": "Flutter",
+            "title4": "Performance History",
+            "title5": "Start Classifying"
+        },
+        "classify": {
+            "title6": "DRAG 'N' DROP FILE HERE, OR CLICK TO SELECT FILE"
+        },
+        "about": {
+            "title6": "Sakshi Doshi",
+            "title7": "Team Leader",
+            "title8": "Parag Ghorpade",
+        ...
+        ...
+        ...
+```
+
+### Dark/Light Mode
+Who doesn't like dark mode nowadays? We gave an option for user to choose between the light and dark mode. 
+
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Screenshot%202020-12-06_201926.png" width="45%" alt="Home page - light" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Screenshot%202020-12-06_194115.png" width="45%" alt="Home page - dark" />
+
+## 2. Flutter App for Android
+
+Our main challenge was to design the flutter app to match the web application. Hence, we used same color chart for the flutter app as the react web app and had to implement all the features in the flutter as the react app. We followed the same procedure while creating the flutter app: 
+  1. Design the adobe XD designs for all the pages. 
+  2. Decide upon the common libraries, font styles and icon sets. 
+  3. Code the static web pages. 
+  4. Create of list of APIs required to serve the frontend for the backend team.
+  5. Integrate the APIs to make the web pages dynamic. 
+
+Here, are the designs of the screens we created in adobe xd before starting the coding part:
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Screenshot%202020-12-06_194115.png" width="45%" alt="Home page - dark" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Screenshot%202020-12-06_194115.png" width="45%" alt="Home page - dark" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Screenshot%202020-12-06_194115.png" width="45%" alt="Home page - dark" />
