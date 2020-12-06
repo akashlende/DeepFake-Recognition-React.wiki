@@ -105,6 +105,7 @@ And, the screenshots of actual flutter app:
 
 **Note:** The designs has app drawer but later we decided to drop the app drawer and use a bottom navigation bar instead. 
 
+### Multi-Lingual 
 The app was translated into 8 languages for localization. We used [Convert Package](https://pub.dev/packages/convert) by flutter itself for displaying the text in various languages. Again, to ease the task of conversion to new languages, we kept the entire content in files renamed with respective languages. 
 ```
 .
@@ -119,6 +120,7 @@ The app was translated into 8 languages for localization. We used [Convert Packa
     └── pa.json
 ```
 
+### Dark/Light Mode
 We also added the all time user favorite light/dark mode switch in the flutter app from the react website.
 
 <img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/home_screen_light.jpeg" width="30%" alt="Home screen light" />
