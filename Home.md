@@ -84,11 +84,11 @@ Our main challenge was to design the flutter app to match the web application. H
 
 Here, are the designs of the screens we created in Adobe XD before starting the coding part: 
 
-<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_Login.png" width="15%" alt="Login screen design" />
-<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_Signup.png" width="15%" alt="Signup screen design" />
-<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_Classify.png" width="15%" alt="Classify screen design" />
-<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_Home.png" width="15%" alt="Home screen design" />
-<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_History.png" width="15%" alt="History screen design" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_Login.png" width="18%" alt="Login screen design" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_Signup.png" width="18%" alt="Signup screen design" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_Classify.png" width="18%" alt="Classify screen design" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_Home.png" width="18%" alt="Home screen design" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/Design_History.png" width="18%" alt="History screen design" />
 
 <br />
 
@@ -97,11 +97,11 @@ Here, are the designs of the screens we created in Adobe XD before starting the 
 
 And, the screenshots of actual flutter app: 
 
-<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/login.jpeg" width="15%" alt="Login screen" />
-<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/signup.jpeg" width="15%" alt="Signup screen" />
-<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/home_screen_dark.jpeg" width="15%" alt="Home screen" />
-<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/classify_screen.jpeg" width="15%" alt="Classify screen" />
-<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/history_screen.jpeg" width="15%" alt="History screen" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/login.jpeg" width="18%" alt="Login screen" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/signup.jpeg" width="18%" alt="Signup screen" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/home_screen_dark.jpeg" width="18%" alt="Home screen" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/classify_screen.jpeg" width="18%" alt="Classify screen" />
+<img src="https://github.com/akashlende/DeepFake-Recognition-React/blob/master/readme/history_screen.jpeg" width="18%" alt="History screen" />
 
 **Note:** The designs has app drawer but later we decided to drop the app drawer and use a bottom navigation bar instead. 
 
@@ -111,12 +111,12 @@ The app was translated into 8 languages for localization. We used [Convert Packa
 .
 └── lang
     ├── en.json
-    └── hi.json
-    └── bn.json
-    └── gu.json
-    └── ml.json
-    └── mr.json
-    └── te.json
+    ├── hi.json
+    ├── bn.json
+    ├── gu.json
+    ├── ml.json
+    ├── mr.json
+    ├── te.json
     └── pa.json
 ```
 
